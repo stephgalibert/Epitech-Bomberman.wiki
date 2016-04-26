@@ -16,7 +16,7 @@ This package use `uncrustify` to format C/C++ langage
  * Uncheck Disable Beautifying language
  * Default beautifier : uncrustify
  * Uncheck Beautify On save
- * Set config path to googleCodeStyle.cfg. The config file is available [here]()
+ * Set config path to googleCodeStyle.cfg. The config file is available [here](https://github.com/seb-saletes/bomberman/blob/master/codeStyle.cfg)
 
 ## autocomplete-clang
 
@@ -69,5 +69,4 @@ Resolve your git merge coflicts in Atom
 
 #### Config 
 None
-
 
