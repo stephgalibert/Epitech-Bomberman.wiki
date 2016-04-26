@@ -109,6 +109,12 @@ C++ files should end in .cpp and header files should end in .hpp. In general, ma
 #### Function Names
 Ordinarily, functions should start with a capital letter and have a capital letter for each new word (a.k.a. "upper camel case" or "Pascal case"). Such names should not have underscores. Prefer to capitalize acronyms as single words
 
+#### private member attribute
+All private member attribute's name must start with an underscore
+
+#### keyword this
+All object member have to be explicitly marks using `this->` keyword
+
 ## Other C++ Features
 #### Casting
 Do not use C-style casts. Instead, use these C++-style casts when explicit type conversion is necessary. 
