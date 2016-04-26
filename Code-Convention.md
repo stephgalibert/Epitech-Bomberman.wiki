@@ -4,7 +4,7 @@
 These rules exist to keep the code base manageable while still allowing coders to use C++ language features productively. This code style is strongly inspired by [Google’s C++ Style Guide](https://google.github.io/styleguide/cppguide.html).  
 
 
-In addition to few exception made for this project, the most useful parts will be copy in this guide.
+In addition to few exception made for this project, the most important parts will be copy in this wiki.
 
 ## Formatting
 Coding style and formatting are pretty arbitrary, but a project is much easier to follow if everyone uses the same style. Individuals may not agree with every aspect of the formatting rules, and some of the rules may take some getting used to, but it is important that all project contributors follow the style rules so that they can all read and understand everyone's code easily.
