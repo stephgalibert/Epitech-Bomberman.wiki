@@ -4,6 +4,8 @@ Go to settings _``ctrl + ,``_, click on _``ìnstall``_ and type the package's na
 # Configure a package in atom
 Go to settings _`ctrl + ,`_, click on _`packages`_ and type the package's name in the search bar then click on it to display the option menu
 
+# Package list
+
 ## atom-beautify
 
 #### Description
