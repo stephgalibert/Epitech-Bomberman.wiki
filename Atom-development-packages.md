@@ -64,7 +64,7 @@ _e.g:_
 `-Ilib/foo/include`  
 Please note the file should contain one command line argument per line. These arguments are passed to clang directly using exec and not via a shell. Therefore any spaces are treated as a part of the command line argument.
 
-## merge-conflict
+## merge-conflicts
 
 #### Description
 Resolve your git merge coflicts in Atom
