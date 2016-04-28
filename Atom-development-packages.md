@@ -67,7 +67,7 @@ Please note the file should contain one command line argument per line. These ar
 ## merge-conflicts
 
 #### Description
-Resolve your git merge coflicts in Atom
+Resolve your git merge conflicts in Atom
 
 #### Config 
 None
