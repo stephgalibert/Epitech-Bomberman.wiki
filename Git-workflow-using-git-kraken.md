@@ -30,9 +30,21 @@ Each of these branches have a specific purpose and are bound to strict rules as 
 #### Feature branches 
 * May branch off from:  `develop`  
 * Must merge back into: `develop`  
-* Branch naming convention:
-Branch's name should start with _`feature/`_ followed by a name describing the new feature using camel case to separate each words.  
+* Branch's name should start with _`feature/`_ followed by a name describing the new feature using camel case to separate each words.  
 
-Feature branches (or sometimes called topic branches) are used to develop new features for the upcoming or a distant future release. When starting development of a feature, the target release in which this feature will be incorporated may well be unknown at that point. The essence of a feature branch is that it exists as long as the feature is in development, but will eventually be merged back into develop (to definitely add the new feature to the upcoming release) or discarded (in case of a disappointing experiment).
+Feature branches are used to develop new features for the upcoming or a distant future release. The essence of a feature branch is that it exists as long as the feature is in development, but will eventually be merged back into develop (to definitely add the new feature to the upcoming release) or discarded (in case of a disappointing experiment).
 
-Feature branches typically exist in developer repos only, not in origin.
+**All feature branches must be reviewed and approved. At least 2 project's participants have to comment the pull request before merging.**
+
+### Release branches 
+* May branch off from: `develop`
+* Must merge back into: `develop` and `master`
+* Branch naming convention: Branch's name should start with _`realease/`_ followed by the version number.
+
+Release branches support preparation of a new production release. They allow for minor bug fixes and preparing meta-data for a release (version number, build dates, etc.). By doing all of this work on a release branch, the develop branch is cleared to receive features for the next big release.
+
+The key moment to branch off a new release branch from develop is when develop reflects the desired state of the new release. 
+
+It is exactly at the start of a release branch that the upcoming release gets assigned a version number. Up until that moment, the develop branch reflected changes for the “next release”, but it is unclear whether that “next release” will eventually become 0.3 or 1.0, until the release branch is started. That decision is made on the start of the release branch and is carried out by the project’s rules on version number bumping.
+
+**All release branches must be reviewed and approved. At least 50% of the project's participants have to comment the pull request before merging.**
