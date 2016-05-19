@@ -83,9 +83,17 @@ Hotfix branches arise from the necessity to act immediately upon an undesired st
 
 ![Create branch procedure](http://pichoster.net/images/2016/05/19/request.jpg)
 
-#### Merging all the commit message into one
-
-
-
 #### Rebase
  Rebasing unifies the lines of development by re-writing changes from the source branch. It simplifies history and it is the most intuitive and clutter-free way to combine commits from multiple developers in a shared branch.
+
+Since interactive rebase is not yet supported by GitKraken, the developer in charge to merge must rewrite all his commit and create an unique commit describing the whole feature.
+The commit message must be in according to this [convention](http://chris.beams.io/posts/git-commit/)
+
+1. Reset the branch since the initial commit (soft reset)
+2. Make a new commit with complete title and description
+3. Force push the new commit
+4. Drag and drop the new branch to the desired location and select the rebase option
+
+![Rebase procedure](http://pichoster.net/images/2016/05/19/rebaseJoin.jpg)
+
+
