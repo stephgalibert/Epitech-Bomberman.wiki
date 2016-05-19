@@ -30,7 +30,7 @@ Each of these branches have a specific purpose and are bound to strict rules as 
 #### Feature branches 
 * May branch off from:  `develop`  
 * Must merge back into: `develop`  
-* Branch's name should start with _`feature/`_ followed by a name describing the new feature using camel case to separate each words. The complete name must be under 25 characters.  
+* Branch's name should start with _`feature/`_ followed by a name describing the new feature using underscore to separate each words. The complete name must be under 25 characters.  
 
 Feature branches are used to develop new features for the upcoming or a distant future release. The essence of a feature branch is that it exists as long as the feature is in development, but will eventually be merged back into develop (to definitely add the new feature to the upcoming release) or discarded (in case of a disappointing experiment).
 
@@ -57,7 +57,7 @@ It is exactly at the start of a release branch that the upcoming release gets as
 #### Hotfix branches 
 * May branch off from: `master`
 * Must merge back into: `develop `and `master`
-* Branch's name should start with _`hotfix/`_ followed by a name describing the new feature using camel case to separate each words. The complete name must be under 25 characters.  
+* Branch's name should start with _`hotfix/`_ followed by a name describing the new feature using underscore to separate each words. The complete name must be under 25 characters.  
 
 Hotfix branches arise from the necessity to act immediately upon an undesired state of a live production version. When a critical bug in a production version must be resolved immediately, a hotfix branch may be branched off from the corresponding tag on the master branch that marks the production version.
 
@@ -66,8 +66,26 @@ Hotfix branches arise from the necessity to act immediately upon an undesired st
 ****
 
 
-## How to merge ?
+## Using GitKraken
+
+#### Create a Branch
+1. Select the branch that you want to diverge from
+2. Click on the option and select `create a branch`
+3. Enter the branch name following the convention listed above
+4. Press `enter `to validate
+
+![Create branch procedure](http://pichoster.net/images/2016/05/19/pjimageyiAmR.jpg)  
+
+#### Submit a pull request
+1. Push your feature branch on the remote
+2. Click on `Create Pull Request`
+3. Select the corresponding branches. Use a valid title and description and click on `Create Pull Request`
+
+![Create branch procedure](http://pichoster.net/images/2016/05/19/request.jpg)
+
+#### Merging all the commit message into one
 
 
 
-
+#### Rebase
+ Rebasing unifies the lines of development by re-writing changes from the source branch. It simplifies history and it is the most intuitive and clutter-free way to combine commits from multiple developers in a shared branch.
