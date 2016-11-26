@@ -76,27 +76,28 @@ Within each section, the declarations generally should be in the following order
 Example:
 
 ```c++
-class MyClass : public OtherClass {
- Public:
-
-  typedef uint32_t Time;
-  enum errorType {
-    BASIC,
-    CRITIC
-  };
-  
-  MyClass();  
+class MyClass : public OtherClass
+{
+Public:
+  MyClass(void);  
   MyClass(int var);
-  ~MyClass() {}
+  ~MyClass(void);
 
-  void SomeFunction();
+  void SomeFunction(void);
 
- private:
+public:
+  typedef uint32_t Time;
+  enum class ErrorType : int
+  {
+    ET_BASIC = 0,
+    ET_CRITIC = 1
+  };
 
-  bool SomeInternalFunction();
+private:
+  bool someInternalFunction();
 
-  int some_var_;
-  int some_other_var_;
+  int _someVar;
+  int _someOtherVar;
 };
 ```
 **The method declaration in .cpp file must follow the prototype order.**
