@@ -80,7 +80,7 @@ Example:
 ```c++
 class MyClass : public OtherClass
 {
-Public:
+public:
   MyClass(void);  
   MyClass(int var);
   ~MyClass(void);
