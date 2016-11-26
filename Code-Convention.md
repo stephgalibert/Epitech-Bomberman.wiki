@@ -51,8 +51,10 @@ void funDeclaration(int nb)
   ...
 }
 
-void emptyFunction() {}
+void emptyFunction(void)
+{
 ```
+}
 
 ## Classes
 
